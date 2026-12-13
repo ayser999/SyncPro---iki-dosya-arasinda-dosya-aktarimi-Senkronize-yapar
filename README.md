@@ -1,4 +1,4 @@
-SyncPro V18 neler yapabiliyor (Windows İçin):
+SyncPro V19 neler yapabiliyor - Windows İçin:
 
 Klasör senkronizasyonu
 
